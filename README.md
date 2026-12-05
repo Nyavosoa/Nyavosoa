@@ -100,9 +100,9 @@ I enjoy building software solutions, exploring data, and creating practical auto
 
 ## 📫 Contact
 
-- **Email:** YOUR_EMAIL
-- **LinkedIn:** YOUR_LINKEDIN_URL
-- **GitHub:** https://github.com/YOUR_GITHUB_USERNAME
+- **Email:** nyavoandrianjakaniaina@gmail.com
+- **LinkedIn:** 
+- **GitHub:** https://github.com/Nyavosoa
 
 <div align="center">
 
