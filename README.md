@@ -101,7 +101,7 @@ I enjoy building software solutions, exploring data, and creating practical auto
 ## 📫 Contact
 
 - **Email:** nyavoandrianjakaniaina@gmail.com
-- **LinkedIn:** 
+- **LinkedIn:** https://www.linkedin.com/in/ny-avo-andrianjakaniaina-9823a12a4/
 - **GitHub:** https://github.com/Nyavosoa
 
 <div align="center">
